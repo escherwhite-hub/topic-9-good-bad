@@ -18,13 +18,20 @@ namespace topic__9_good_bad
         }
         private void pictureBox1_Click(object sender, EventArgs e)
         {
-            imgGood.Visible = false;
+            
         }
 
         private void btnGood_Click(object sender, EventArgs e)
         {
+            imgBad.Visible = false;
             imgGood.Visible = true;
         }
 
+        private void btnBad_Click(object sender, EventArgs e)
+        {
+            imgGood.Visible = false;
+            imgBad.Visible = true;
+
+        }
     } 
 }

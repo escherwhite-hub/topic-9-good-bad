@@ -83,5 +83,8 @@
   <ItemGroup>
     <None Include="Resources\good image.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1bf8561e8a8f0f5d1fc1c0f5d1854fe6_t.jpeg" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

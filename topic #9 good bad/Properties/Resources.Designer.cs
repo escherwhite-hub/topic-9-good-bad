@@ -63,6 +63,16 @@ namespace topic__9_good_bad.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _1bf8561e8a8f0f5d1fc1c0f5d1854fe6_t {
+            get {
+                object obj = ResourceManager.GetObject("1bf8561e8a8f0f5d1fc1c0f5d1854fe6_t", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap good_image {
             get {
                 object obj = ResourceManager.GetObject("good image", resourceCulture);
